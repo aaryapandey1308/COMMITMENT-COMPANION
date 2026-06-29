@@ -1,0 +1,244 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+@import "tailwindcss";
+
+:root {
+  /* Default: Professional Polish theme (light) */
+  --bg-app: #F8FAFC;
+  --bg-card: #ffffff;
+  --border-color: #e2e8f0; /* slate-200 */
+  --text-primary: #0f172a; /* slate-900 */
+  --text-secondary: #475569; /* slate-600 */
+  --text-muted: #94a3b8; /* slate-400 */
+  --bg-hover: #f1f5f9; /* slate-100 */
+  --card-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+  --accent-color: #4f46e5; /* indigo-600 */
+  --accent-hover: #4338ca; /* indigo-700 */
+}
+
+/* Also apply professional polish explicitly to the theme-polish class */
+.theme-polish {
+  --bg-app: #F8FAFC;
+  --bg-card: #ffffff;
+  --border-color: #e2e8f0;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+  --bg-hover: #f1f5f9;
+  --card-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+  --accent-color: #4f46e5;
+  --accent-hover: #4338ca;
+}
+
+/* Dark Slate Theme */
+.theme-dark {
+  --bg-app: #06080e;
+  --bg-card: #0b111e;
+  --border-color: #1e293b;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --bg-hover: #1e293b;
+  --card-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+  --accent-color: #6366f1;
+  --accent-hover: #4f46e5;
+}
+
+/* Cyberpunk Theme */
+.theme-cyber {
+  --bg-app: #000000;
+  --bg-card: #050505;
+  --border-color: #33ff33;
+  --text-primary: #33ff33;
+  --text-secondary: #22aa22;
+  --text-muted: #115511;
+  --bg-hover: #0a1f0a;
+  --card-shadow: 0 0 8px rgba(51, 255, 51, 0.4);
+  --accent-color: #33ff33;
+  --accent-hover: #22cc22;
+}
+
+/* Solar Warmth Theme */
+.theme-solar {
+  --bg-app: #0f0e0c;
+  --bg-card: #151310;
+  --border-color: #3e3225;
+  --text-primary: #fdf6e3;
+  --text-secondary: #93a1a1;
+  --text-muted: #586e75;
+  --bg-hover: #211b15;
+  --card-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.4);
+  --accent-color: #b58900;
+  --accent-hover: #cb4b16;
+}
+
+/* Monochrome Theme */
+.theme-mono {
+  --bg-app: #0a0a0a;
+  --bg-card: #121212;
+  --border-color: #262626;
+  --text-primary: #ffffff;
+  --text-secondary: #a3a3a3;
+  --text-muted: #525252;
+  --bg-hover: #1c1c1c;
+  --card-shadow: none;
+  --accent-color: #ffffff;
+  --accent-hover: #e5e5e5;
+}
+
+/* System Accent Highlight overrides */
+.accent-indigo {
+  --accent-color: #6366f1;
+  --accent-hover: #4f46e5;
+  --color-indigo-50: #f5f3ff;
+  --color-indigo-100: #ede9fe;
+  --color-indigo-200: #ddd6fe;
+  --color-indigo-300: #c7d2fe;
+  --color-indigo-400: #818cf8;
+  --color-indigo-500: #6366f1;
+  --color-indigo-600: #4f46e5;
+  --color-indigo-700: #4338ca;
+  --color-indigo-800: #3730a3;
+  --color-indigo-900: #312e81;
+  --color-indigo-950: #1e1b4b;
+}
+
+.theme-polish.accent-indigo {
+  --accent-color: #4f46e5;
+  --accent-hover: #4338ca;
+}
+
+.accent-amber {
+  --accent-color: #f59e0b;
+  --accent-hover: #d97706;
+  --color-indigo-50: #fffbeb;
+  --color-indigo-100: #fef3c7;
+  --color-indigo-200: #fde68a;
+  --color-indigo-300: #fcd34d;
+  --color-indigo-400: #fbbf24;
+  --color-indigo-500: #f59e0b;
+  --color-indigo-600: #d97706;
+  --color-indigo-700: #b45309;
+  --color-indigo-800: #92400e;
+  --color-indigo-900: #78350f;
+  --color-indigo-950: #451a03;
+}
+
+.accent-emerald {
+  --accent-color: #10b981;
+  --accent-hover: #059669;
+  --color-indigo-50: #ecfdf5;
+  --color-indigo-100: #d1fae5;
+  --color-indigo-200: #a7f3d0;
+  --color-indigo-300: #6ee7b7;
+  --color-indigo-400: #34d399;
+  --color-indigo-500: #10b981;
+  --color-indigo-600: #059669;
+  --color-indigo-700: #047857;
+  --color-indigo-800: #065f46;
+  --color-indigo-900: #064e3b;
+  --color-indigo-950: #022c22;
+}
+
+.accent-rose {
+  --accent-color: #f43f5e;
+  --accent-hover: #e11d48;
+  --color-indigo-50: #fff1f2;
+  --color-indigo-100: #ffe4e6;
+  --color-indigo-200: #fecdd3;
+  --color-indigo-300: #fda4af;
+  --color-indigo-400: #fb7185;
+  --color-indigo-50: #f43f5e;
+  --color-indigo-600: #e11d48;
+  --color-indigo-700: #be123c;
+  --color-indigo-800: #9f1239;
+  --color-indigo-900: #881337;
+  --color-indigo-950: #4c0519;
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-serif: "Playfair Display", Georgia, serif;
+
+  --color-theme-app: var(--bg-app);
+  --color-theme-card: var(--bg-card);
+  --color-theme-edge: var(--border-color);
+  --color-theme-primary: var(--text-primary);
+  --color-theme-secondary: var(--text-secondary);
+  --color-theme-muted: var(--text-muted);
+  --color-theme-hover: var(--bg-hover);
+  --color-theme-accent: var(--accent-color);
+}
+
+/* Custom global styles for premium feel */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.3);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(99, 102, 241, 0.2);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(99, 102, 241, 0.4);
+}
+
+/* Markdown styling for coach chat */
+.markdown-body {
+  font-size: 0.925rem;
+  line-height: 1.6;
+}
+
+.markdown-body p {
+  margin-bottom: 0.75rem;
+}
+
+.markdown-body ul, .markdown-body ol {
+  margin-bottom: 0.75rem;
+  padding-left: 1.25rem;
+  list-style-type: disc;
+}
+
+.markdown-body li {
+  margin-bottom: 0.25rem;
+}
+
+.markdown-body strong {
+  font-weight: 600;
+  color: var(--color-indigo-400);
+}
+
+/* Pulsing visual for active session */
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.3;
+  }
+  100% {
+    transform: scale(0.95);
+    opacity: 0.8;
+  }
+}
+
+.pulse-ring {
+  animation: pulse-ring 3s infinite ease-in-out;
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Commitment Companion",
+  "description": "An AI-first schedule recovery partner that intercepts productivity failure before it happens, adapting your commitments, focus blocks, and life events dynamically.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
